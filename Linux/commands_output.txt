@@ -1,0 +1,41 @@
+total 84
+drwxr-x--- 14 girialok151 girialok151 4096 Dec  4 14:36 .
+drwxr-xr-x  4 root        root        4096 Dec  4 05:29 ..
+-rw-------  1 girialok151 girialok151 7250 Dec  4 14:52 .bash_history
+-rw-r--r--  1 girialok151 girialok151  220 Mar 31  2024 .bash_logout
+-rw-r--r--  1 girialok151 girialok151 3809 Nov  4 08:13 .bashrc
+drwx------  2 girialok151 girialok151 4096 Dec  4 05:29 .cache
+drwxr-xr-x  3 girialok151 girialok151 4096 Nov  4 09:19 .config
+drwxrwxr-x  3 girialok151 girialok151 4096 Dec  4 06:44 cse103_lab
+drwxrwxr-x  3 girialok151 girialok151 4096 Dec  4 05:39 developer-portfolio
+drwxrwxr-x  2 girialok151 girialok151 4096 Dec  4 05:29 .docker
+drwxrwxr-x  2 girialok151 girialok151 4096 Dec  4 06:43 docs
+drwxr-xr-x  6 girialok151 girialok151 4096 Dec  4 14:31 .gemini
+-rw-rw-r--  1 girialok151 girialok151   57 Dec  4 05:38 .gitconfig
+drwxrwxr-x  2 girialok151 girialok151 4096 Dec  4 14:53 Linux
+drwx------  3 girialok151 girialok151 4096 Dec  4 14:36 .local
+drwxrwxr-x  3 girialok151 girialok151 4096 Dec  4 05:29 .npm
+-rw-r--r--  1 girialok151 girialok151  807 Mar 31  2024 .profile
+-rwxr-xr-x  1 girialok151 girialok151  913 Dec  4 14:31 README-cloudshell.txt
+drwxrwxr-x  2 girialok151 girialok151 4096 Dec  4 06:43 src
+-rw-r--r--  1 girialok151 girialok151    0 Dec  4 05:29 .sudo_as_admin_successful
+drwxrwxr-x  2 girialok151 girialok151 4096 Dec  4 06:43 tests
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0   4336  3316 ?        Ss   14:31   0:00 /bin/bash /google/scripts/onrun.sh sleep infinity
+syslog         9  0.0  0.0 222156  3856 ?        Ssl  14:31   0:00 /usr/sbin/rsyslogd
+root          25  0.0  0.3  38816 27928 ?        S    14:31   0:00 /usr/bin/python /usr/bin/supervisord -n -c /google/devshell/supervisord.conf --pidfile=/var/run/supervisor.pid --logfile=/var/log/supervisord.log
+root          26  0.0  0.0   6212  2604 ?        S    14:31   0:00 logger -t supervisord
+root          74  0.0  0.0  12036  4268 ?        S<s  14:31   0:00 sshd: /usr/sbin/sshd -p 22 -o AuthorizedKeysFile=/etc/ssh/keys/authorized_keys [listener] 0 of 10-60 startups
+root          78  0.0  0.0  12032  4244 ?        S<s  14:31   0:00 sshd: /usr/sbin/sshd -f /etc/ssh/sshd_config_2222 [listener] 0 of 10-100 startups
+root         535  0.0  1.0 2028572 89088 ?       Sl   14:31   0:01 /usr/bin/dockerd -p /var/run/docker.pid --mtu=1460 --registry-mirror=https://asia-mirror.gcr.io
+root         660  0.0  0.1 1267476 8688 ?        Sl   14:31   0:00 /google/devshell/editor/proxy/editor-proxy -static-content-dir=/google/devshell/editor/code-oss-for-cloud-shell/static-content -etag-file=/google/devshell/editor/proxy/code-oss-for-cloud-shell-etags.txt -editor-dir=/google/devshell/editor/code-oss-for-cloud-shell
+root         661  0.0  0.0  16344  6420 ?        S    14:31   0:00 sudo /google/devshell/tmux-agent
+Filesystem                         Size  Used Avail Use% Mounted on
+overlay                            119G  109G   10G  92% /
+tmpfs                               64M     0   64M   0% /dev
+/dev/sda1                          119G  109G   10G  92% /root
+/dev/disk/by-id/google-home-part1  4.8G  3.0M  4.6G   1% /home
+shm                                 64M     0   64M   0% /dev/shm
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       642Mi       5.9Gi       1.1Mi       1.5Gi       7.1Gi
+Swap:             0B          0B          0B
