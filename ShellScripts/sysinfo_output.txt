@@ -1,0 +1,16 @@
+==================================
+System Information Report
+Author: Your Name
+Date: Sat Dec  5 03:52:21 AM UTC 2026
+==================================
+CPU model: Intel(R) Xeon(R) CPU @ 2.20GHz
+CPU count: 2
+Memory: 678Mi used out of 7.8Gi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+    682 containerd       0.1
+    546 dockerd          0.0
+     24 python           0.0
+
+Report generated successfully.
